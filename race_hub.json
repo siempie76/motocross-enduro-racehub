@@ -1,0 +1,19 @@
+{
+  "updatedAt": "2026-12-25",
+  "version": 11,
+  "series": [
+    {
+      "id": "mxgp",
+      "shortLabel": "MXGP",
+      "fullTitle": "FIM Motocross World Championship",
+      "calendarSeason": 2027,
+      "standingsSeason": 2026,
+      "standingsSubtitle": "2026 Final Standings • Official",
+      "accentHex": 4294927872,
+      "rounds": [],
+      "standings": [],
+      "results": [],
+      "pastRaces": []
+    }
+  ]
+}
